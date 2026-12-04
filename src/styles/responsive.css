@@ -1,0 +1,98 @@
+    /* =========================================================
+       6. АДАПТИВНОСТЬ И REDUCED MOTION
+       ========================================================= */
+    @media (max-width: 1050px) {
+      .desktop-nav { gap: 13px; }
+      .header-phone { display: none; }
+      .hero-inner { grid-template-columns: 1.1fr .9fr; }
+      .footer-grid { grid-template-columns: 1.3fr 1fr 1fr; }
+      .footer-grid > :last-child { grid-column: 2/4; }
+    }
+    @media (max-width: 820px) {
+      :root { --header-height: 70px; }
+      .container { width: min(100% - 32px, 680px); }
+      .section { padding: 70px 0; }
+      .desktop-nav, .header-whatsapp { display: none; }
+      .header-phone { display: inline; font-size: 12px; }
+      .menu-toggle { display: grid; }
+      .hero { min-height: auto; }
+      .hero-inner { grid-template-columns: 1fr; gap: 5px; padding-top: 66px; padding-bottom: 48px; }
+      .hero-copy { max-width: 650px; }
+      .hero-visual { min-height: 350px; }
+      .hero-orbit { width: 330px; }
+      .hero-visual-card { width: 245px; }
+      .float-chip-top { right: 7%; } .float-chip-bottom { left: 9%; }
+      .benefit-row { grid-template-columns: repeat(2,1fr); }
+      .service-grid { grid-template-columns: repeat(2,1fr); }
+      .steps-grid { grid-template-columns: repeat(2,1fr); }
+      .review-grid { grid-template-columns: repeat(2,1fr); }
+      .review-grid > :last-child { display: none; }
+      .price-layout, .calculator-layout, .contact-grid, .about-grid { grid-template-columns: 1fr; }
+      .estimate-card { position: static; }
+      .team-grid { grid-template-columns: repeat(2,1fr); }
+      .footer-grid { grid-template-columns: repeat(2,1fr); }
+      .footer-grid > :last-child { grid-column: auto; }
+      .stats-grid { grid-template-columns: repeat(2,1fr); row-gap: 30px; }
+      .bottom-nav { position: fixed; z-index: 55; right: 10px; bottom: 9px; left: 10px; display: grid; grid-template-columns: repeat(5,1fr); padding: 8px 5px calc(8px + env(safe-area-inset-bottom)); border: 1px solid var(--line); border-radius: 19px; background: color-mix(in srgb, var(--surface) 92%, transparent); box-shadow: 0 8px 30px rgba(10,45,36,.16); backdrop-filter: blur(18px); }
+      .bottom-nav a { min-height: 49px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border-radius: 12px; color: var(--muted); font-size: 9px; font-weight: 700; }
+      .bottom-nav a svg { width: 19px; height: 19px; }
+      .bottom-nav a.active { color: var(--accent-dark); background: var(--accent-soft); }
+      [data-theme="dark"] .bottom-nav a.active { color: #a3ead7; }
+      .floating-whatsapp { right: 18px; bottom: 82px; width: 52px; height: 52px; }
+      .site-footer { padding-bottom: 105px; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 560px) {
+      .container { width: calc(100% - 30px); }
+      .brand { font-size: 15px; }
+      .brand-mark { width: 36px; height: 36px; }
+      .header-actions { gap: 7px; }
+      .header-phone { display: none; }
+      .theme-toggle, .menu-toggle { width: 44px; height: 44px; }
+      h1 { font-size: clamp(39px, 12vw, 56px); }
+      h2 { font-size: 32px; }
+      .hero-inner { padding-top: 54px; }
+      .hero-copy > p { font-size: 15px; }
+      .hero-buttons { display: grid; grid-template-columns: 1fr; }
+      .hero-buttons .btn { width: 100%; }
+      .hero-visual { min-height: 315px; }
+      .hero-orbit { width: 290px; }
+      .float-chip { padding: 9px 11px; font-size: 10px; }
+      .float-chip-top { right: 0; } .float-chip-bottom { left: 0; }
+      .benefit-row { gap: 17px 10px; }
+      .benefit-item { align-items: flex-start; gap: 9px; }
+      .benefit-icon { width: 36px; height: 36px; border-radius: 12px; }
+      .benefit-item strong { font-size: 11px; }
+      .benefit-item small { font-size: 10px; }
+      .service-grid, .review-grid, .steps-grid, .discount-grid, .guarantee-grid, .property-price-grid { grid-template-columns: 1fr; }
+      .service-card { min-height: 235px; }
+      .review-grid > :last-child { display: block; }
+      .ba-stage { height: 250px; }
+      .cta-panel { align-items: flex-start; flex-direction: column; padding: 30px 25px; }
+      .cta-panel .btn { width: 100%; }
+      .page-intro { padding: 55px 0 32px; }
+      .page-intro h1 { font-size: 40px; }
+      .service-full-card { padding: 21px; }
+      .checklist { grid-template-columns: 1fr; }
+      .price-card, .calculator-form, .estimate-card, .contact-info, .feedback-form { padding: 21px; }
+      .price-table th, .price-table td { padding: 12px 5px; font-size: 11px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .field.full { grid-column: auto; }
+      .range-line { align-items: stretch; flex-direction: column; }
+      .range-number { width: 100%; }
+      .team-grid { gap: 12px; }
+      .team-card { padding: 17px 10px; }
+      .team-avatar { width: 82px; height: 82px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
+      .footer-grid > :first-child { grid-column: 1/-1; }
+      .footer-title { font-size: 12px; }
+      .footer-links a, .footer-links button { font-size: 12px; }
+      .rating-summary { gap: 14px; padding: 18px; }
+      .rating-score { font-size: 40px; }
+      .modal { padding: 25px 21px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+      #bubble-canvas { display: none; }
+    }
