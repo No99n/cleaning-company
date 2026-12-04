@@ -1,8 +1,7 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  // Относительные пути позволяют разместить dist/ в подпапке хостинга.
-  base: './',
+  base: '/cleaning-company/',
   server: {
     host: '0.0.0.0',
   },
